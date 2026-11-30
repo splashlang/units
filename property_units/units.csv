@@ -1,0 +1,600 @@
+property_id,unit,name,conversion,coefficient,primary,ucum
+0,1000th in,thousandth of inch,2.54,-5,false,[in_i]/1000
+0,cm,centimeter,1,-2,false,cm
+0,Fr,"Charrière, french (Gauge of catheters)",0.33333333,-3,false,[Ch]
+0,ft,foot,0.3048,,false,[ft_i]
+0,in,inch,0.0254,,false,[in_i]
+0,km,kilometer,1,3,false,km
+0,m,meter,1,,true,m
+0,micron,micron,1,-6,false,um
+0,mile,mile,1609.3,,false,[mi_i]
+0,mm,millimeter,1,-3,false,mm
+0,nm,nanometer,1,-9,false,nm
+0,pc,parsec,3.085678,16,false,pc
+0,yd,yard,0.9144,,false,[yd_i]
+0,Å,ångström,1,-10,false,Ao
+0,μm,micrometer,1,-6,false,um
+1,AU,astronomic unit,0.9105953,-30,false,AU
+1,cg,centogram,1,-2,false,cg
+1,dg,decigram,1,-1,false,dg
+1,dram,Dram,,,false,[dr_av]
+1,fg,femtogram,1,-18,false,fg
+1,g,gram,1,-3,false,g
+1,grain,grain,6.48,-5,false,[gr]
+1,kg,kilogram,1,,true,kg
+1,lbm,pound mass,0.4536,,false,[lb_av]
+1,mg,milligram,1,-6,false,mg
+1,mp,proton mass,1.6726231,-27,false,[m_p]
+1,mₑ,electron mass,9.1093897,-31,false,[m_e]
+1,ng,nanogram,1,-12,false,ng
+1,oz (avoirdupois),ounce,0.02835,,false,[oz_av]
+1,oz (troy),Troy ounce,,,false,[oz_tr]
+1,pg,picogram,1,-15,false,pg
+1,t,tonne,1,3,false,t
+1,ton (US),ton (US),907.2,,false,[ston_av]
+1,u,unified atomic mass unit,1.6605402,-27,false,AMU
+1,μg,microgram,1,-9,false,ug
+2,d,day,86400,,false,d
+2,h,hour,3600,,false,h
+2,min,minute,60,,false,min
+2,mo,month,0,,false,mo
+2,ms,millisecond,1,-3,false,ms
+2,s,second,1,,true,s
+2,wk,week,604800,,false,wk
+2,yr,year,3.156,7,false,a
+2,μs,microsecond,1,-6,false,us
+3,K,Kelvin,1,,true,K
+3,°C,degrees Celsius,1,,false,Cel
+3,°F,degrees Fahrenheit,0.5555,,false,[degF]
+3,°R,degrees Rankine,0.5555,,false,[degR]
+4,A,Ampère,1,,true,A
+4,abampere,,1,1,false,10A
+4,statampere,,3.3356,-10,false,33356.10−14A
+5,% body,,1,,false,%{Body}
+5,"% head, neck",,0.11,,false,%{HeadNeck}
+5,% lower limb,,0.22,,false,%{LowerLimb}
+5,% trunk,,0.22,,false,%{Trunk}
+5,% upper limb,,0.11,,false,%{UpperLimb}
+5,acre (Imperial),,4047,,false,[acr_br]
+5,acre (US),,4047,,false,[acr_US]
+5,ar,are,1,,false,ar
+5,cm²,,1,-4,false,cm2
+5,ft²,,0.0929,,false,[sft_i]
+5,hectare,hectare,1,5,false,har
+5,in²,,6.452,-4,false,[sin_i]
+5,mile² (US),square mile (US),2.59,6,false,[smi_us]
+5,mm²,,1,-6,false,mm2
+5,m²,square meter,1,,true,m2
+5,yd²,,0.8361,,false,[syd_i]
+5,µm²,,1,-12,false,um2
+5,HPF,High power field,0,,false,[HPF]
+6,cc,cubic centimeter,1,-6,false,cm3
+6,cl,centilitre,1,-5,false,cL
+6,dl,decilitre,1,-4,false,dL
+6,fl oz (US),fluid ounce (US),,,false,[foz_us]
+6,fl,femtoLitre,1,-15,false,fL
+6,ft³,cubic foot,0.02832,,false,[cft_i]
+6,gallon (US),US gallon,3.785,-3,false,[gal_us]
+6,in³,cubic inch,1.639,-5,false,[cin_i]
+6,l,litre,1,-3,false,L
+6,LPF,Low power field,0,,false,[LPF]
+6,ml,millilitre,1,-6,false,mL
+6,mm³,cubic milimeter,1,-6,false,mm3
+6,m³,cubic meter,1,,true,m3
+6,pt (US),US pint,473.2,-6,false,[pt_us]
+6,µL,micro litre,1,-6,false,uL
+6,µm³,cubic micrometer,1,-18,false,um3
+6,drop,drop,0.05,-6,false,[drp]
+7,cfh,cubic feet per hour,7.87,-6,false,[cft_i]/h
+7,cfm,cubic feet per minute,4.72,-4,false,[cft_i]/min
+7,cfs,cubic feet per second,0.02832,,false,[cft_i]/s
+7,drops/min,,0,,false,[drp]/min
+7,gal/s,,3.785,-3,false,[gal_us]/s
+7,gph,,1.051,-6,false,[gal_us]/h
+7,gpm,,6.308,-5,false,[gal_us]/min
+7,in³/s,,1.639,-5,false,[cin_i]/s
+7,l/h,,0.36,,false,L/h
+7,l/min,,6,-2,false,L/min
+7,l/s,,1,-3,false,L/s
+7,ml/h,,3.6,-4,false,mL/h
+7,ml/min,,6,-5,false,mL/min
+7,ml/s,,1,-6,false,mL/s
+7,m³/s,,1,,true,m3/s
+7,{129/128},Volume per time,0,,false,
+8,cm³/g,,1,-3,false,cm3/g
+8,ft³/lbm,,0.0624,,false,[cft_i]/[lb_av]
+8,m³/kg,,1,,true,m3/kg
+8,µm³/g,,1,-15,false,um3/g
+9,cm²/g,,1,-1,false,cm2/g
+9,ft²/lbm,,0.2048,,false,[sft_i]/[lb_av]
+9,m²/kg,,1,,true,m2/kg
+9,um²/lbm,,2.205,-12,false,um2/[lb_av]
+10,cm/s,,1,-2,false,cm/s
+10,ft/min,,5.08,-3,false,[ft_i]/min
+10,ft/s,,0.3048,,false,[ft_i]/s
+10,km/h,,0.278,,false,km/h
+10,m/h,,2.78,-4,false,m/h
+10,m/s,meter per second,1,,true,m/s
+10,mile/h (mph),,0.477,,false,[mi_i]/h
+10,mm/24h,,1.158,-8,false,mm/(24.h)
+10,mm/h,,2.78,-7,false,mm/h
+10,mm/s,,1,-3,false,mm/s
+11,cm/s²,,1,-2,false,cm/s2
+11,ft/h²,,2.35,-8,false,[ft_i]/h2
+11,ft/min²,,8.47,-5,false,[ft_i]/min2
+11,ft/s²,,0.3048,,false,[ft_i]/s2
+11,gn,standard acceleration of free fall,9.80665,,false,[g]
+11,m/h²,,7.716,-8,false,m/h2
+11,m/s²,,1,,true,m/s2
+12,g·cm/s,,1,-5,false,g.cm/s
+12,kg·m/s,,1,,true,kg.m/s
+12,lbm·ft/min,,2.3,-3,false,[lb_av].[ft_i]/min
+12,lbm·ft/s,,0.1383,,false,[lb_av].[ft_i]/s
+13,rad/h,,2.78,-4,false,rad/h
+13,rad/min,,0.01667,,false,rad/min
+13,rad/s,,1,,true,rad/s
+13,rev/min,revolutions per minute,0.1047,,false,2[pi]rad/min
+14,7.72E+08·rad/h²,,2.78,-4,false,772.10+6.rad/h2
+14,rad/s²,,1,,true,rad/s2
+15,g·cm²/s,,1,-7,false,g.cm2/s
+15,kg·m²/s,,1,,true,kg.m2/s
+15,lb·ft²/min,,7.02,-4,false,[lb_av].[sft_i]/min
+15,lb·ft²/s,,0.04215,,false,[lb_av].[sft_i]/s
+16,cm4,,1,-8,false,cm4
+16,ft4,,8.63,-3,false,[ft_i]4
+16,in4,,4.16,-7,false,[in_i]4
+16,m4,,1,,true,m4
+17,g·cm²,,1,-7,false,g.cm2
+17,kg·m²,,1,,true,kg.m2
+17,lbf·ft·s²,,1.355,,false,[lbf_av].[ft_i].s2
+17,lbm·ft²,,0.04214,,false,[lb_av].[sft_i]
+17,lbm·in²,,2.93,-4,false,[lb_av].[sin_i]
+18,g·cm/s²,,1,-5,false,g.cm/s2
+18,kg·m/s²,,1,,true,kg.m/s2
+18,lbm·ft/min²,,3.84,-5,false,[lb_av].[ft_i]/min2
+18,lbm·ft/s²,,0.1383,,false,[lb_av].[ft_i]/s2
+19,g/24h,,6.672,-6,false,g/(24.h)
+19,g/d,,6.672,-6,false,g/d
+19,g/s,,1,-3,false,g/s
+19,kg/h,,2.78,-4,false,kg/h
+19,kg/s,,1,,true,kg/s
+19,lbm/h,,1.26,-4,false,[lb_av]/h
+19,lbm/min,,7.56,-3,false,[lb_av]/min
+19,lbm/s,,0.4536,,false,[lb_av]/s
+19,mg/24h,,1.158,-11,false,mg/(24.h)
+19,mg/h,,2.78,-10,false,mg/h
+19,mg/min,,1.6,-8,false,mg/min
+19,mmol/24h,,0,,false,mmol/(24.h)
+19,{124/128},{MASS/TIME},0,,false,
+19,{384/128},{AMOUNT (MOLE)/TIME},0,,false,
+19,μg/24h,,1.158,-14,false,ug/(24.h)
+19,μg/h,,2.78,-13,false,ug/h
+19,μg/min,,1.6,-11,false,ug/min
+20,g/cm²·s,,1,1,false,g/cm2.s
+20,g/m²·h,,2.78,-7,false,g/m2.h
+20,g/m²·min,,1.667,-5,false,g/m2.min
+20,kg/m²·s,,1,,true,kg/m2.s
+20,lbm/ft²·h,,1.356,-3,false,[lb_av]/[sft_i].h
+20,lbm/ft²·min,,0.0814,,false,[lb_av]/[sft_i].min
+20,lbm/ft²·s,,4.883,,false,[lb_av]/[sft_i].s
+21,g/cm²,,1,1,false,g/cm2
+21,g/m²,,1,-3,false,g/m2
+21,mg/m²,,1,-6,false,mg/m2
+21,g/m^2.7,mass per height^2.7 (BSA),0,,false,g/m27.10-1
+21,kg/m²,,1,,true,kg/m2
+21,lbm/ft²,,4.883,,false,[lb_av]/[sft_i]
+21,lbm/in²,,703,,false,[lb_av]/[sin_i]
+21,ton/mile²,,3.5,-4,false,[ston_av]/[mi_i]2
+21,{124/335},{MASS/AREA},0,,false,
+22,g/cm³,,1,,false,g/cm3
+22,grain/ft³,,2.289,-3,false,[gr]/[cft_i]
+22,kg/m³,,1,,true,kg/m3
+22,lbm/ft³,,16.02,,false,[lb_av]/[cft_i]
+22,lbm/gal,,119.8,,false,[lb_av]/[gal_us]
+22,lbm/in³,,27,,false,[lb_av]/[cin_i]
+23,g/cm³·h,,0.2778,,false,g/cm3.h
+23,g/cm³·min,,16.67,,false,g/cm3.min
+23,g/cm³·s,,1,,false,g/cm3.s
+23,kg/m³·s,,1,,true,kg/m3.s
+23,lbm/ft³·h,,4.45,-3,false,[lb_av]/[cft_i].h
+23,lbm/ft³·min,,0.267,,false,[lb_av]/[cft_i].min
+23,lbm/ft³·s,,16.02,,false,[lb_av]/[cft_i].s
+24,g/cm²·atm·s,,9.869,-5,false,g/cm2.atm.s
+24,kg/N·s,,1,,true,kg/N.s
+24,lbm/ft²·atm·h,,1.339,-8,false,[lb_av]/[sft_i].atm.h
+26,dyn/cm³,,1,1,false,dyn/cm3
+26,lbf/ft³,,157.1,,false,[lbf_av]/[cft_i]
+26,N/m³,,1,,true,N/m3
+27,dyn,,1,-5,false,dyn
+27,gf,gram force,9.807,-3,false,gf
+27,kg·m/s²,,1,,false,kg.m/s2
+27,kgf,kilogram force,9.8067,,false,kgf
+27,kip,,4,,false,k[lbf_av]
+27,lbf,pound force,4.448,,false,[lbf_av]
+27,N,newton,1,,true,N
+27,pdl,poundal,0.1383,,false,[lb_av].[ft_i]/s2
+27,tf,tonne force,8,,false,Mgf
+28,dyn/cm,,1,-3,false,dyn/cm
+28,lbf/ft,,14.6,,false,[lbf_av]/[ft_i]
+28,lbf/in,,175,,false,[lbf_av]/[in_i]
+28,N/m,,1,,true,N/m
+29,atm,,1.01325,5,false,atm
+29,bar,bar,1,5,false,bar
+29,mmH₂O,millimeters of water column,9.80665,,false,mm[H2O]
+29,cmH₂O,centimeters of water column,98.0665,,false,cm[H2O]
+29,mH₂O,meters of water column,9806.65,,false,m[H2O]
+29,dyn/cm²,,1,-1,false,dyn/cm2
+29,ftH₂O,feet of water column,2989.06692,,false,[ft_i'H2O]
+29,inHg,inches of mercury,3386.3788,,false,[in_i'Hg]
+29,inH₂O,inches of water column,249.08891,,false,[in_i'H2O]
+29,kgf/m²,kilogram force per square meter,9.80665,,false,kgf/m2
+29,daPa,decaPascal,1,1,false,daPa
+29,hPa,hectoPascal,1,2,false,hPa
+29,kPa,kiloPascal,1,3,false,kPa
+29,lbf/ft²,pounds force per square foot,47.88,,false,[lbf_av]/[ft_i]2
+29,psi,pounds per square inch,6894.75729316836,,false,[psi]
+29,mbar,millibar,1,2,false,mbar
+29,mmHg,millimeters of mercury,133.322,,false,mm[Hg]
+29,N/m²,Newtons per square meter,,,true,N/m2
+29,Pa,Pascal,1,,false,Pa
+29,pdl/ft²,poundal per square foot,1.48816394356955,,false,([lb_av].[ft_i]/s2)/[sft_i]
+29,ton/in²,short tons force per square inch,13789514.5863367,,false,2000[lbf_av]/[sin_i]
+30,dyn/cm³,,1,1,false,dyn/cm3
+30,kgf/cm³,,9.807,6,false,kgf/cm3
+30,lbf/ft³,,157.1,,false,[lbf_av]/[cft_i]
+30,lbf/in³,,2.71,5,false,[lbf_av]/[cin_i]
+30,N/m³,,1,,true,N/m3
+30,tf/ft³,,3.14,5,false,Mgf/[cft_i]
+31,dyn/g,,1,-2,false,dyn/g
+31,N/kg,,1,,true,N/kg
+31,{358/124},{FORCE/MASS},0,,false,
+32,dyn·cm,,1,-7,false,dyn.cm
+32,kg·ft,,2.989,,false,kg.[ft_i]
+32,lbm·ft,,1.356,,false,[lb_av].[ft_i]
+32,N·m,,1,,true,N.m
+32,pdl·ft,,0.0421,,false,([lb_av].[ft_i]/s2).[ft_i]
+33,P,poise,0,,false,P
+33,cP,centipoise,1,-2,false,cP
+33,kg/m·h,,2.78,-4,false,kg/m.h
+33,kg/m·s,,1,,true,kg/m.s
+33,KU,Krebs units,0,,false,
+33,lbm/ft·h,,4.134,-4,false,[lb_av]/[ft_i].h
+33,lbm/ft·s,,1.488,,false,[lb_av]/[ft_i].s
+33,N·s/m²,,1,,false,N.s/m2
+34,ft²/h,,2.581,-5,false,[sft_i]/h
+34,ft²/s,,0.0929,,false,[sft_i]/s
+34,m²/h,,2.778,-4,false,m2/h
+34,m²/s,,1,,true,m2/s
+34,St,Stokes,1,-4,false,St
+36,cm²/s,,1,-4,false,cm2/s
+36,ft²/h,,2.58,-5,false,[sft_i]/h
+36,ft²/s,,0.0929,,false,[sft_i]/s
+36,m²/h,,2.78,-4,false,m2/h
+36,m²/s,,1,,true,m2/s
+37,Btu,British thermal unit,1055,,false,[Btu]
+37,cal,calory,4.187,,false,cal
+37,erg,,1,-7,false,erg
+37,eV,,1.60207,-19,false,eV
+37,ft·lbf,,1.356,,false,[ft_i].[lbf_av]
+37,ft·pdl,,0.04214,,false,[ft_i].([lb_av].[ft_i]/s2)
+37,hp·h,,2.685,6,false,[HP].h
+37,hp·min,,4.48,4,false,[HP].min
+37,hp·s,,745.8,,false,[HP].s
+37,in·lbf,,0.113,,false,[in_i].[lbf_av]
+37,J,Joule,1,,true,J
+37,kcal,,4187,,false,kcal
+37,kW·h,,3.6,6,false,kW.h
+37,therm,,1.055,8,false,100000[Btu]
+38,1055 Btu/s,,0.293,,false,1055[Btu]/s
+38,Btu/min,,17.6,,false,[Btu]/min
+38,cal/s,,4.187,,false,cal/s
+38,erg/s,,1,-7,false,erg/s
+38,ft·pdl/s,,0.04214,,false,[ft_i].([lb_av].[ft_i]/s2)/s
+38,ft·lbf/s,,1.356,,false,[ft_i].[lbf_av]/s
+38,hp,,745.8,,false,[HP]
+38,in·lbf/s,,0.113,,false,[in_i].[lbf_av]/s
+38,kcal/s,,4187,,false,kcal/s
+38,kW,,1,3,false,kW
+38,mW,,1,-3,false,mW
+38,MW,,1,6,false,MW
+38,TR,ton of refrigeration,3517,,false,12000[Btu]/s
+38,W,Watt,1,,true,W
+39,Btu/ft,,3461,,false,[Btu]/[ft_i]
+39,cal/cm,,418.7,,false,cal/cm
+39,erg/cm,,1,-5,false,erg/cm
+39,ft·lbf/ft,,4.449,,false,[ft_i].[lbf_av]/[ft_i]
+39,hp·h/ft,,8.81,6,false,[HP].h/[ft_i]
+39,J/m,,1,,true,J/m
+39,kcal/cm,,4.187,5,false,kcal/cm
+39,kWh/ft,,1.18,7,false,kW.h/[ft_i]
+40,Btu/ft²,,11,,false,[Btu]/[sft_i]
+40,cal/cm²,,41,,false,cal/cm2
+40,erg/cm²,,1,-3,false,erg/cm2
+40,ft·lbf/ft²,,14.6,,false,[ft_i].[lbf_av]/[sft_i]
+40,hp·h/ft²,,2.89,7,false,[HP].h/[sft_i]
+40,J/m²,,1,,true,J/m2
+40,J/cm²,Joules per square centimeter,1,4,false,J/cm2
+40,kcal/cm²,,4.187,7,false,kcal/cm2
+40,kWh/ft²,,3.87,7,false,kW.h/[sft_i]
+41,Btu/ft³,,3.73,4,false,[Btu]/[cft_i]
+41,cal/cm³,,4.187,6,false,cal/cm3
+41,erg/cm³,,1,-1,false,erg/cm3
+41,ft·lbf/ft³,,47.9,,false,[ft_i].[lbf_av]/[cft_i]
+41,hp·h/ft³,,9.48,7,false,[HP].h/[cft_i]
+41,J/m³,,1,,true,J/m3
+41,kcal/cm³,,4.187,9,false,kcal/cm3
+41,kWh/ft³,,1.271,8,false,kW.h/[cft_i]
+41,kWh/m³,,3.6,6,false,kW.h/m3
+42,Btu/s·ft,,3461,,false,[Btu]/s.[ft_i]
+42,cal/s·cm,,418.7,,false,cal/s.cm
+42,erg/s·cm,,1,-5,false,erg/s.cm
+42,ft·lbf/s·ft,,4.449,,false,[ft_i].[lbf_av]/s.[ft_i]
+42,kcal/s·cm,,4.187,5,false,kcal/s.cm
+42,W/m,,1,,true,W/m
+43,Btu/h·ft²,,3.156,,false,[Btu]/h.[sft_i]
+43,Btu/s·ft²,,11,,false,[Btu]/s.[sft_i]
+43,cal/s·cm²,,41,,false,cal/s.cm2
+43,erg/s·cm²,,1,-3,false,erg/s.cm2
+43,ft·lbf/s·ft²,,14.6,,false,[ft_i].[lbf_av]/s.[sft_i]
+43,hp/ft²,,8028,,false,[HP]/[sft_i]
+43,kcal/s·cm²,,4.187,7,false,kcal/s.cm2
+43,kW/ft²,,1.072,4,false,kW/[sft_i]
+43,W/m2,,1,,true,W/m2
+44,Btu/h·ft³,,10.36,,false,[Btu]/h.[cft_i]
+44,Btu/s·ft³,,3.73,4,false,[Btu]/s.[cft_i]
+44,cal/s·cm³,,4.187,6,false,cal/s.cm3
+44,erg/s·cm³,,1,-1,false,erg/s.cm3
+44,ft·lbf/s·ft³,,47.9,,false,[ft_i].[lbf_av]/s.[cft_i]
+44,hp/ft³,,2.63,4,false,kcal/s.cm3
+44,kcal/s·cm³,,4.187,9,false,kcal/s.cm3
+44,kW/ft³,,3.53,4,false,kW/[cft_i]
+44,W/m³,,1,,true,W/m3
+45,btu/lbm,,2326,,false,[Btu]/[lb_av]
+45,cal/g,,4187,,false,cal/g
+45,ft·lbf/lbm,,2.99,,false,[ft_i].[lbf_av]/[lb_av]
+45,hp·h/lbm,,5.92,6,false,[HP].h/[lb_av]
+45,J/kg,,1,,true,J/kg
+45,kcal/g,,4.187,6,false,kcal/g
+45,kW·h/lbm,,7.94,6,false,kW.h/[lb_av]
+45,m²/s²,,1,,false,m2/s2
+46,Btu/lbm·°F,,4187,,false,[Btu]/[lb_av].[degF]
+46,cal/g·°C,,4187,,false,cal/g.Cel
+46,erg/g·°C,,1,-4,false,erg/g.Cel
+46,ft·lbf/lbm·°F,,5.38,,false,[ft_i].[lbf_av]/[lb_av].[degF]
+46,J/kg·K,,1,,true,J/kg.K
+46,m²/s²·K,,1,,false,m2/s2.K
+47,Btu·in/h·ft2·°F,,0.1442,,false,[Btu].[in_i]/h.[sft_i].[degF]
+47,Btu/h·ft·°F,,1.731,,false,[Btu]/h.[ft_i].[degF]
+47,cal/s·cm·°C,,418.7,,false,cal/s.cm.Cel
+47,erg/s·cm·°C,,1,-5,false,erg/s.cm.Cel
+47,ft·lbf/h·ft·°F,,2.22,-3,false,[ft_i].[lbf_av]/h.[ft_i].[degF]
+47,kcal/h·m·°C,,1.163,,false,kcal/h.m.Cel
+47,W/m·K,,1,,true,W/m.K
+48,Btu/h·ft²·°F,,5.679,,false,[Btu]/h.[sft_i].[degF]
+48,cal/s·cm²·°C,,41,,false,cal/s.cm2.Cel
+48,erg/s·cm²·°C,,1,-3,false,erg/s.cm2.Cel
+48,kcal/h·ft²·°C,,12.52,,false,kcal/h.[sft_i].Cel
+48,kcal/h·m²·°C,,1.163,,false,kcal/h.m2.Cel
+48,W/m²·K,,1,,true,W/m2.K
+49,abvolt,,1,-8,false,10-8V
+49,kg·m²/A·s³,,1,,false,kg.m2/A.s3
+49,mV,millivolt,1,-3,false,mV
+49,statvolt,,299.8,,false,299792458.10-6V
+49,V,Volt,1,,true,V
+49,kV,kilovolt,1,3,false,kV
+49,mV,millivolt,1,-3,false,mV
+49,µV,microvolt,1,-6,false,uV
+49,W/A,,1,,false,W/A
+50,abohm,,1,-9,false,10-9Ohm
+50,kg·m²/A²·s³,,1,,false,kg.m2/A2.S3
+50,statohm,,8.988,11,false,8987551787.10+2Ohm
+50,V/A,,1,,false,V/A
+50,Ω,Ohm,1,,true,Ohm
+52,abvolt/m,,1,-8,false,10-8V/m
+52,kg·m/A·s³,,1,,false,kg.m/A.s3
+52,statvolt/m,,299.8,,false,299792458.10-6V/m
+52,V/cm,,1,2,false,V/cm
+52,V/in,,39.4,,false,V/[in_i]
+52,V/m,,1,,true,V/m
+53,kg·m²/A·s²,,1,,false,kg.m2/A.s2
+53,V·s,,1,,false,V.s
+53,Wb,Weber,1,,true,Wb
+54,abhenry,,1,-9,false,10-9H
+54,H,Henry,1,,true,H
+54,kg·m²/A²·s²,,1,,false,kg.m2/a2.s2
+54,stathenry,,8.988,11,false,8987552.10+5H
+54,V·s/A,,1,,false,V.s/a
+54,Wb/A,,1,,false,Wb/A
+56,1,,1,,true,1
+56,10³,,1,3,false,10*3
+56,10⁶,,1,6,false,10*6
+56,10⁹,,1,9,false,10*9
+56,10¹²,,1,12,false,10*12
+56,%,,1,-2,false,%
+57,IU,International Units,1,,true,[iU]
+57,kIU,kilo International Units,1,3,false,k[iU]
+57,mIU,milli International Units,1,-3,false,m[iU]
+58,mmol,millimole,1,-3,false,mmol
+58,mol,mole,1,,true,mol
+58,mosmol,milliosmol,0,,false,mosm
+58,nmol,nanomole,1,-9,false,nmol
+58,osmol,,0,,false,osm
+58,pmol,picomole,1,-12,false,pmol
+58,μmol,micromol,1,-6,false,umol
+59,g/100ml,,0,,false,g/(100.mL)
+59,g/L,,0,,false,g/L
+59,mg/L,,0,,false,mg/L
+59,pH,Acidity,0,,false,[pH]
+59,{124/124},{MASS/MASS},0,,false,
+59,{124/129},{MASS/VOLUME},0,,false,
+59,{129/129},{VOLUME/VOLUME},0,,false,
+59,{380/129},{QUALIFIED REAL/VOLUME},0,,false,
+59,{380/124},{QUALIFIED REAL/MASS},0,,false,
+59,{381/129},{AMOUNT (Eq)/VOLUME},0,,false,
+59,{384/124},{AMOUNT (mole)/MASS},0,,false,
+59,{384/129},{AMOUNT (mole)/VOLUME},0,,false,
+59,{384/384},{AMOUNT (mole)/AMOUNT (mole)},0,,false,
+59,{385/129},{MASS (IU)/VOLUME},0,,false,
+59,{445/129},{Mass (Units)/VOLUME},0,,false,
+59,{124/384},{MASS/AMOUNT (mole)},0,,false,
+59,{380/384},{QUALIFIED REAL/AMOUNT (mole)},0,,false,
+59,{384/380},{AMOUNT (mole)/QUALIFIED REAL},0,,false,
+59,μg/L,,0,,false,ug/L
+59,ng/L,,0,,false,ng/L
+59,10⁹/L,,0,,false,10*9/L
+59,copies/mL,,0,,false,{copies}/mL
+59,copies/µg,,0,,false,{copies}/ug
+59,log copies/mL,,0,,false,{log_copies}/mL
+59,10³ copies/mL,,0,,false,10*3{Copies}/mL
+59,pmol/8·10⁸ RBC,pmol/8·10⁸ red blood cells,0,,false,pmol/8.10*8{RBC}
+60,/min,per minute,1,,true,/min
+60,Hz,herz,1,,true,Hz
+60,kHz,kiloherz,1,3,false,kHz
+60,MHz,megaherz,1,6,false,MHz
+60,milliHz,miliherz,1,-3,false,mHz
+60,{380/128},{QUALIFIED REAL/TIME},0,,false,
+61,B,bel sound pressure,1,,true,B[SPL]
+61,dB SPL,decibel sound pressure,1,-1,false,dB[SPL]
+61,dB HL,decibel hearing level,1,-1,false,dB[SPL]{HL}
+61,dB nHL,decibel normal hearing level,1,-1,false,dB[SPL]{nHL}
+61,dB SL,decibel sensation level,1,-1,false,dB[SPL]{SL}
+61,dB SNR,decibel signal-to-noise ratio,1,-1,false,dB[SPL]{SNR}
+61,dB A,decibel A-weighting,1,-1,false,dB[SPL]{A}
+61,dB B,decibel B-weighting,1,-1,false,dB[SPL]{B}
+61,dB C,decibel C-weighting,1,-1,false,dB[SPL]{C}
+62,Eq,,1,,true,eq
+62,mEq,,1,-3,false,meq
+63,{121/128},{ENERGY/TIME},,,false,
+63,{363},{POWER},,,false,
+65,mu,,1,-3,false,mu
+65,u,unified atomic mass unit,1,0,true,u
+66,A·s,,1,,false,A.s
+66,abcoulomb,,1,1,false,10C
+66,C,Coulomb,1,,true,C
+66,mC,milliCoulomb,1,-3,false,mC
+66,e,Elementary charge,1.60217733,-19,false,[e]
+66,statcoulomb,,3.336,-10,false,333564.10−15C
+67,cd,candela,1,,true,cd
+68,"""",second,4.8481368E-06,,false,''
+68,',minute,0.00029088821,,false,'
+68,rad,radian,1,,true,rad
+68,°,degree,0.0174533,,false,deg
+69,sr,steradian,1,,true,sr
+70,abfarad,,1,9,false,GF
+70,F,Farad,1,,true,F
+70,statfarad,,1.113,-12,false, 11126.10-16F
+71,mho,mho,1,,false,mho
+71,mmho,millimho,1,3,false,mmho
+71,mS,millisiemens,1,3,false,mS
+71,S,siemens,1,,true,S
+72,T,Tesla,1,,true,T
+73,lm,lumen,1,,true,lm
+74,lx,lux,1,,true,lx
+75,Bq,Becquerel,1,,true,Bq
+76,Gy,Gray,1,,true,Gy
+76,cGy,centigray,1,-2,false,cGy
+76,mGy,milligray,1,-3,false,mGy
+76,J/kg,Joules per kilogram,1,,false,J/kg
+76,Sv,Sievert,1,,false,Sv
+76,mSv,millisievert,1,,false,mSv
+76,µSv,microsievert,1,,false,uSv
+77,1,,1,,true,1
+77,%,Percent,1,-2,false,%
+77,ppb,parts per billion,1,-9,false,[ppb]
+77,ppm,parts per million,1,-6,false,[ppm]
+77,ppt,parts per thousand,1,-3,false,[ppth]
+78,ml/min/1.73m²,,1,,true,mL/min/(173.10*-2.m2)
+79,Ashman Units,Ashman Units,4,-6,false,4.uV.s
+79,V·h,Volt hours,3600,,false,V.h
+79,V·s,Volt seconds,1,,true,V.s
+80,{128/128},{Time/Time},0,,false,
+81,dioptre,Dioptre (lens),1,,true,[diop]
+82,daPa/s,decaPascals per second,,,false,daPa/s
+82,mmH₂O/s,millimeters of water per second,,,false,mm[H2O]/s
+82,Pa/s,Pascals per second,1,,false,Pa/s
+82,{125/128},{PRESSURE/TIME},0,,false,
+84,Hz/s,Hertz per second,1,,false,Hz/s
+84,kHz/s,Kilohertz per second,,,false,kHz/s
+85,U,enzyme unit,1,,true,U
+85,arb. unit,arbitrary unit,1,,true,[arb'U]
+85,p.d.u.,procedure defined unit,1,,true,[arb'U]{p.d.u.}
+85,SQ-U,standardized quality unit,1,,true,[arb'U]{SQ-U}
+85,SQ-T,standardized quality unit tablet,1,,true,[arb'U]{SQ-T}
+85,SQ-HDM,standardized quality unit house dust mite,1,,true,[arb'U]{SQ-HDM}
+85,SQ-Bet,standardized quality unit betula,1,,true,[arb'U]{SQ-Bet}
+59,{755/129},{ARB. UNIT/VOLUME},0,,false,
+86,{124/124/128},{MASS/MASS/TIME},0,,false,
+86,{124/335/128},{MASS/AREA/TIME},0,,false,
+86,{129/335/128},{VOLUME/AREA/TIME},0,,false,
+86,{129/124/128},{VOLUME/MASS/TIME},0,,false,
+87,µV²,microVolt squared,,,true,uV2
+88,µV²/Hz,microVolt squared per hertz,,,true,uV2/Hz
+89,min/km,minutes per kilometer,0.06,,false,min/km
+89,min/mile,minutes per mile,0.0372822715,,false,min/[mi_i]
+89,s/m,seconds per meter,,,true,s/m
+90,µmol/min,micromole per minute,,,true,umol/min
+90,nmol/mL/h,nanomole per millilitre per hour,,,false,nmol/mL/h
+91,{129/128/335},{VOLUME/TIME/AREA},0,,false,
+92,{129/335},{VOLUME/AREA},0,,false,
+93,mitoses/50 HPF,mitoses per 50 high power fields,0,,false,{mitoses}/50.[HPF]
+93,mitoses/40 HPF,mitoses per 40 high power fields,0,,false,{mitoses}/40.[HPF]
+93,mitoses/10 HPF,mitoses per 10 high power fields,0,,false,{mitoses}/10.[HPF]
+93,mitoses/HPF,mitoses per high power field,0,,false,{mitoses}/[HPF]
+93,mitoses/5 mm²,mitoses per 5 square millimetres,0,,false,{mitoses}/5.mm2
+93,mitoses/7.95 mm²,mitoses per 7.95 square millimetres,0,,false,{mitoses}/795.10-2.mm2
+93,mitoses/9.8 mm²,mitoses per 9.8 square millimetres,0,,false,{mitoses}/98.10-1.mm2
+93,mitoses/11.85 mm²,mitoses per 11.85 square millimetres,0,,false,{mitoses}/1185.10-3.mm2
+93,mitoses/17.2 mm²,mitoses per 17.2 square millimetres,0,,false,{mitoses}/172.10-1.mm2
+85,CU,categorical unit,0,,true,[arb'U]{CU}
+94,{122/335},{LENGTH/AREA},0,,false,
+94,mm/m²,millimeters per square meter,0,,false,mm/m2
+95,{119/129},{CONCENTRATION/VOLUME},0,,false,
+95,ng/mL/cm³,nanograms per millilitre per cubic centimetre,0,,false,ng/mL/cm3
+95,μg/L/cm³,micrograms per litre per cubic centimetre,0,,false,ug/L/cm3
+60,/s,per second,1,,false,/s
+60,/h,per hour,2.778,-4,false,/h
+60,/d,per day,1.157,-5,false,/d
+60,/wk,per week,1.653,-6,false,/wk
+60,/mo,per month,3.803,-7,false,/mo
+60,/a,per year,3.169,-8,false,/a
+2,yr (Julian),Julian year,3.156,7,false,a_j
+80,h/d,hours per day,4.167,-2,false,h/d
+80,h/wk,hours per week,5.952,-3,false,h/wk
+80,h/mo,hours per month,1.369,-3,false,h/mo
+80,h/a,hours per year,1.141,-4,false,h/a
+80,d/wk,days per week,1.429,-1,false,d/wk
+80,d/mo,days per month,3.285,-2,false,d/mo
+80,d/a,days per year,2.738,-3,false,d/a
+80,wk/mo,weeks per month,2.3,-1,false,wk/mo
+80,wk/a,weeks per year,1.916,-2,false,wk/a
+80,mo/a,months per year,8.333,-2,false,mo/a
+19,kg/d,,1.157,-5,false,kg/d
+19,kg/wk,,1.653,-6,false,kg/wk
+19,kg/mo,,3.803,-7,false,kg/mo
+19,g/wk,,1.653,-9,false,g/wk
+19,g/mo,,3.803,-10,false,g/mo
+19,mg/d,,1.157,-11,false,mg/d
+19,mg/wk,,1.653,-12,false,mg/wk
+19,mg/mo,,3.803,-13,false,mg/mo
+19,μg/d,,1.157,-14,false,ug/d
+19,μg/wk,,1.653,-15,false,ug/wk
+19,μg/mo,,3.803,-16,false,ug/mo
+19,oz/d,ounces per day,3.281,-7,false,[oz_av]/d
+19,oz/wk,ounces per week,4.687,-8,false,[oz_av]/wk
+10,cm/d,,1.157,-7,false,cm/d
+10,cm/wk,,1.653,-8,false,cm/wk
+10,cm/mo,,3.803,-9,false,cm/mo
+10,mm/d,,1.157,-8,false,mm/d
+10,mm/wk,,1.653,-9,false,mm/wk
+10,mm/mo,,3.803,-10,false,mm/mo
+6,dm³,cubic decimetre,1,-3,false,dm3
+6,cup (US),US cup,2.366,-4,false,[cup_us]
+6,cup (metric),metric cup,2.5,-4,false,[cup_m]
+6,tbsp (US),US tablespoon,1.479,-5,false,[tbs_us]
+6,tbsp (metric),metric tablespoon,1.5,-5,false,[tbs_m]
+6,tsp (US),US teaspoon,4.929,-6,false,[tsp_us]
+6,tsp (metric),metric teaspoon,5,-6,false,[tsp_m]
+61,dB,decibel,1,-1,false,dB
+79,µV·ms,microvolt milliseconds,1,-9,false,uV.ms
+79,mV·ms,millivolt milliseconds,1,-6,false,mV.ms
+63,J/min,joules per minute,1.667,-2,false,J/min

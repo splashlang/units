@@ -1,0 +1,92 @@
+id,property,openehr_code
+0,Length,122
+1,Mass,124
+2,Time,128
+3,Temperature,127
+4,Electric current,334
+5,Area,335
+6,Volume,129
+7,"Flow Rate, Volume",126
+8,Specific Volume,336
+9,Specific Surface,337
+10,Velocity,338
+11,Acceleration,339
+12,Momentum,340
+13,"Velocity, Angular",341
+14,"Acceleration, Angular",342
+15,"Momentum, Angular",343
+16,"Moment Inertia, Area",344
+17,"Moment Inertia, Mass",345
+18,Momentum Flow Rate,346
+19,"Flow Rate, Mass",347
+20,"Flux, Mass",348
+21,Mass per Area,349
+22,Density,350
+23,"Flow Rate, Mass/Volume",351
+24,"Flow Rate, Mass/Force",352
+26,Specific Weight,354
+27,Force,355
+28,Surface Tension,356
+29,Pressure,125
+30,"Force, Body",357
+31,Force per Mass,358
+32,Torque,359
+33,"Viscosity, Dynamic",360
+34,"Viscosity, Kinematic",361
+36,Diffusion Coefficient,362
+37,Energy,121
+38,Power,363
+39,"Energy, Linear",364
+40,Energy per Area,365
+41,Energy Density,366
+42,"Power, Linear",367
+43,Power Flux,368
+44,Power Density,369
+45,Specific Energy,370
+46,"Specific Heat, Gas Constant",371
+47,Thermal Conductivity,372
+48,Heat Transfer Coefficient,373
+49,Electric Potential,374
+50,Resistance,375
+52,Electric Field Strength,377
+53,Magnetic Flux,378
+54,Inductance,379
+56,Qualified real,380
+57,Mass (IU),385
+58,Amount (mole),384
+59,Concentration,119
+60,Frequency,382
+61,Sound pressure level,123
+62,Amount (Eq),381
+63,Work,130
+64,<not set>,118
+65,Mass (Units),445
+66,Electric charge,498
+67,Light intensity,499
+68,"Angle, plane",497
+69,"Angle, solid",500
+70,Electric capacitance,501
+71,Electric conductance,502
+72,Magnetic flux density,503
+73,Luminous flux,504
+74,Illuminance,505
+75,Radioactivity,506
+76,Energy dose,508
+77,Proportion,507
+78,Glomerular filtration rate,586
+79,Electric Potential Time,655
+80,Time Fraction,709
+81,Refractive power,685
+82,"Rate of Change, Pressure",708
+84,"Rate of Change, Frequency",754
+85,Arbitrary,755
+86,Medication dose rate,756
+87,Spectral power,757
+88,Spectral power density,758
+89,Pace,759
+90,Enzyme activity,760
+91,Flow rate (volume) per area,761
+92,Volume per area,762
+93,Mitotic count,763
+94,Length per area,764
+95,Concentration per volume,765
